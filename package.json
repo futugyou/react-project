@@ -40,7 +40,7 @@
     "dayjs": "^1.11.23",
     "fluid-framework": "^3.17.0",
     "framer-motion": "^15.0.3",
-    "html-to-image": "^1.11.13",
+    "html-to-image": "^2.0.5",
     "idb-keyval": "^6.3.0",
     "immer": "^11.2.16",
     "jwt-decode": "^4.0.0",
