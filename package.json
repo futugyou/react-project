@@ -26,7 +26,7 @@
     "@tanstack/react-query": "^5.109.0",
     "@tanstack/react-query-persist-client": "^5.109.0",
     "@tldraw/tldraw": "^5.7.0",
-    "@uiw/react-color": "^2.10.13",
+    "@uiw/react-color": "^2.10.15",
     "@vercel/analytics": "^2.0.1",
     "@vercel/speed-insights": "^2.1.1",
     "axios": "^1.23.0",
